@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hello World — JavaScript (onload)</title>
+  <script>
+    function showGreeting() {
+      const el = document.getElementById("greeting");
+      if (el) el.textContent = "Hello, World!";
+      console.log("Hello, World!");
+    }
+  </script>
+</head>
+<body onload="showGreeting()">
+  <h1 id="greeting">Loading…</h1>
+</body>
+</html>
